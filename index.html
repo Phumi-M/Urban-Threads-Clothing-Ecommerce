@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Urban Threads - Streetwear Fashion</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-brand">
+                <h1><a href="index.html">Urban Threads</a></h1>
+            </div>
+            <button class="mobile-menu-toggle" id="mobileMenuToggle" aria-label="Toggle menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="index.html" class="nav-link active">Home</a></li>
+                <li><a href="#shop" class="nav-link">Shop</a></li>
+                <li><a href="about.html" class="nav-link">About</a></li>
+                <li class="dropdown">
+                    <a href="#" class="nav-link dropdown-toggle">Customer Service</a>
+                    <ul class="dropdown-menu">
+                        <li><a href="shipping.html">Shipping Info</a></li>
+                        <li><a href="returns.html">Returns</a></li>
+                        <li><a href="size-guide.html">Size Guide</a></li>
+                        <li><a href="faq.html">FAQ</a></li>
+                    </ul>
+                </li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+            <div class="nav-actions">
+                <div class="nav-account" id="navAccount">
+                    <a href="login.html" class="account-btn" aria-label="Account">
+                        <span>👤</span>
+                        <span id="accountLabel">Login / Sign Up</span>
+                    </a>
+                </div>
+                <button class="wishlist-btn" id="wishlistBtn" aria-label="Wishlist">
+                    <span>♡</span>
+                    <span class="wishlist-count" id="wishlistCount">0</span>
+                </button>
+                <button class="cart-btn" id="cartBtn">
+                    <span>🛒</span>
+                    <span class="cart-count" id="cartCount">0</span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Toast Notification Container -->
+    <div class="toast-container" id="toastContainer"></div>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <h2>Streetwear Redefined</h2>
+            <p>Discover the latest trends in urban fashion</p>
+            <a href="#shop" class="btn-primary">Shop Now</a>
+        </div>
+    </section>
+
+    <!-- New Arrivals Section -->
+    <section class="new-arrivals-section">
+        <div class="container">
+            <h2 class="section-title">New Arrivals You'll Love</h2>
+            <div class="carousel-container">
+                <button class="carousel-btn carousel-prev" id="carouselPrev" aria-label="Previous">‹</button>
+                <div class="carousel-wrapper">
+                    <div class="carousel-track" id="carouselTrack">
+                        
+                    </div>
+                </div>
+                <button class="carousel-btn carousel-next" id="carouselNext" aria-label="Next">›</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Shop Section -->
+    <section class="shop-section" id="shop">
+        <div class="container">
+            <h2 class="section-title">Our Collection</h2>
+            
+            <!-- Category Filter -->
+            <div class="category-filter">
+                <button class="filter-btn active" data-category="all">All</button>
+                <button class="filter-btn" data-category="hoodies">Hoodies</button>
+                <button class="filter-btn" data-category="tshirts">T-shirts</button>
+                <button class="filter-btn" data-category="sneakers">Sneakers</button>
+                <button class="filter-btn" data-category="accessories">Accessories</button>
+            </div>
+
+            <!-- Products Grid -->
+            <div class="products-grid" id="productsGrid">
+               
+            </div>
+        </div>
+    </section>
+
+    <!-- Cart Modal -->
+    <div class="cart-modal" id="cartModal">
+        <div class="cart-content">
+            <div class="cart-header">
+                <h2>Your Cart</h2>
+                <button class="close-btn" id="closeCart">&times;</button>
+            </div>
+            <div class="cart-items" id="cartItems">
+                <p class="empty-cart">Your cart is empty</p>
+            </div>
+            <div class="cart-footer">
+                <div class="cart-total">
+                    <strong>Total: R<span id="cartTotal">0.00</span></strong>
+                </div>
+                <a href="cart.html" class="btn-secondary" id="viewCartPageBtn" style="display: inline-block; text-align: center; margin-bottom: 0.5rem;">View cart summary</a>
+                <button class="btn-primary" id="checkoutBtn">Checkout</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Contact Section -->
+    <section class="contact-section" id="contact">
+        <div class="container">
+            <h2 class="section-title">Contact Us</h2>
+            <div class="contact-info-simple">
+                <div class="contact-item">
+                    <strong>Email:</strong>
+                    <p>contact@urbanthreads.com</p>
+                </div>
+                <div class="contact-item">
+                    <strong>Phone:</strong>
+                    <p>(555) 123-4567</p>
+                </div>
+                <div class="contact-item">
+                    <strong>Address:</strong>
+                    <p>123 Street Fashion Ave, Urban City, UC 12345</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Urban Threads</h3>
+                    <p>Your destination for premium streetwear. We curate the latest trends in urban fashion.</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="#shop">Shop</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Customer Service</h4>
+                    <ul>
+                        <li><a href="customer-service/shipping.html">Shipping Info</a></li>
+                        <li><a href="customer-service/returns.html">Returns</a></li>
+                        <li><a href="customer-service/size-guide.html">Size Guide</a></li>
+                        <li><a href="customer-service/faq.html">FAQ</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Newsletter</h4>
+                    <p>Subscribe to get updates on new arrivals and special offers.</p>
+                    <form class="newsletter-form" id="newsletterForm">
+                        <input type="email" placeholder="Your email" required>
+                        <button type="submit" class="btn-primary">Subscribe</button>
+                    </form>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Urban Threads. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Firebase SDKs (namespaced v8 for existing firebase.* usage) -->
+    <script src="https://www.gstatic.com/firebasejs/8.10.0/firebase-app.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/8.10.0/firebase-auth.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/8.10.0/firebase-firestore.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/8.10.0/firebase-analytics.js"></script>
+    
+    <!-- Custom Firebase Setup -->
+    <script src="firebase-init.js"></script>
+    <script src="firebase-auth.js"></script>
+    <script src="firebase-firestore.js"></script>
+    
+    <!-- Main App Script (module = uses import/Firestore) -->
+    <script type="module" src="script.js"></script>
+    <!-- Fallback: if module fails (e.g. file://), load products with Firebase v8 and show images -->
+    <script>
+    (function() {
+        function proxyUrl(url) {
+            if (!url || typeof url !== 'string') return '';
+            var u = url.trim();
+            if (u.indexOf('http') !== 0) return u;
+            return 'https://proxy.duckduckgo.com/iu/?u=' + encodeURIComponent(u);
+        }
+        document.addEventListener('DOMContentLoaded', function() {
+            setTimeout(function() {
+                var grid = document.getElementById('productsGrid');
+                if (!grid || grid.children.length > 0) return;
+                if (typeof firebase === 'undefined') return;
+                firebase.firestore().collection('products').get().then(function(snap) {
+                    var products = [];
+                    snap.forEach(function(doc) {
+                        var d = doc.data();
+                        var img = (d.imageURL || d.image || '').trim();
+                        products.push({ id: doc.id, name: d.name, price: d.price, category: d.category, imageURL: img, image: img });
+                    });
+                    if (products.length === 0) return;
+                    var placeholder = 'data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 width=%22100%22 height=%22100%22%3E%3Crect fill=%22%23eee%22/%3E%3C/svg%3E';
+                    function fmtCat(c) {
+                        if (!c) return '';
+                        var s = (c + '').toLowerCase().trim().replace(/\s+/g, '');
+                        if (s === 't-shirts' || s === 'tshirts') return 'T-shirts';
+                        if (s === 'hoodies') return 'Hoodies';
+                        if (s === 'sneakers') return 'Sneakers';
+                        if (s === 'accessories') return 'Accessories';
+                        return c;
+                    }
+                    window.products = products;
+                    var html = products.map(function(p) {
+                        var url = p.imageURL || p.image || '';
+                        var src = url ? proxyUrl(url) : placeholder;
+                        var cat = fmtCat(p.category);
+                        var pid = (p.id || '').replace(/"/g, '&quot;');
+                        return '<div class="product-card" data-product-id="' + pid + '" onclick="window.location.href=\'product.html?id=' + p.id + '\'"><div class="product-image"><img src="' + src + '" alt="' + (p.name || '').replace(/"/g, '&quot;') + '" referrerpolicy="no-referrer" onerror="this.src=\'' + placeholder + '\';this.onerror=null"></div><div class="product-info"><div class="product-category">' + cat + '</div><div class="product-name">' + (p.name || '') + '</div><div class="product-price">R' + (p.price != null ? Number(p.price).toFixed(2) : '0.00') + '</div><button class="add-to-cart-btn" type="button">Add to Cart</button></div></div>';
+                    }).join('');
+                    grid.innerHTML = html;
+                    grid.querySelectorAll('.add-to-cart-btn').forEach(function(btn) {
+                        btn.onclick = function(e) {
+                            e.stopPropagation();
+                            var card = e.target.closest('.product-card');
+                            var id = card && card.getAttribute('data-product-id');
+                            if (id && window.addToCart) window.addToCart(id);
+                        };
+                    });
+                    var carouselTrack = document.getElementById('carouselTrack');
+                    if (carouselTrack && carouselTrack.children.length === 0 && products.length > 0) {
+                        function shuffle(arr) {
+                            var a = arr.slice();
+                            for (var i = a.length - 1; i > 0; i--) {
+                                var j = Math.floor(Math.random() * (i + 1));
+                                var t = a[i]; a[i] = a[j]; a[j] = t;
+                            }
+                            return a;
+                        }
+                        var first8 = shuffle(products).slice(0, 8);
+                        var carouselHtml = first8.map(function(p) {
+                            var url = p.imageURL || p.image || '';
+                            var src = url ? proxyUrl(url) : placeholder;
+                            var cat = fmtCat(p.category);
+                            var pid = (p.id || '').replace(/"/g, '&quot;');
+                            return '<div class="carousel-item"><div class="product-card" data-product-id="' + pid + '" onclick="window.location.href=\'product.html?id=' + p.id + '\'"><div class="product-image"><img src="' + src + '" alt="' + (p.name || '').replace(/"/g, '&quot;') + '" referrerpolicy="no-referrer" onerror="this.src=\'' + placeholder + '\';this.onerror=null"></div><div class="product-info"><div class="product-category">' + cat + '</div><div class="product-name">' + (p.name || '') + '</div><div class="product-price">R' + (p.price != null ? Number(p.price).toFixed(2) : '0.00') + '</div><button class="add-to-cart-btn" type="button">Add to Cart</button></div></div></div>';
+                        }).join('');
+                        carouselTrack.innerHTML = carouselHtml;
+                        carouselTrack.querySelectorAll('.add-to-cart-btn').forEach(function(btn) {
+                            btn.onclick = function(e) {
+                                e.stopPropagation();
+                                var card = e.target.closest('.product-card');
+                                var id = card && card.getAttribute('data-product-id');
+                                if (id && window.addToCart) window.addToCart(id);
+                            };
+                        });
+                        var prevBtn = document.getElementById('carouselPrev');
+                        var nextBtn = document.getElementById('carouselNext');
+                        if (prevBtn) prevBtn.onclick = function() { carouselTrack.scrollBy({ left: -220, behavior: 'smooth' }); };
+                        if (nextBtn) nextBtn.onclick = function() { carouselTrack.scrollBy({ left: 220, behavior: 'smooth' }); };
+                    }
+                }).catch(function(err) { console.error('Firestore fallback error:', err); });
+            }, 800);
+        });
+    })();
+    </script>
+</body>
+</html>

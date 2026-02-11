@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cart Summary - Urban Threads</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-brand">
+                <h1><a href="index.html">Urban Threads</a></h1>
+            </div>
+            <button class="mobile-menu-toggle" id="mobileMenuToggle" aria-label="Toggle menu">
+                <span></span><span></span><span></span>
+            </button>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="index.html" class="nav-link">Home</a></li>
+                <li><a href="index.html#shop" class="nav-link">Shop</a></li>
+                <li><a href="about.html" class="nav-link">About</a></li>
+                <li class="dropdown">
+                    <a href="#" class="nav-link dropdown-toggle">Customer Service</a>
+                    <ul class="dropdown-menu">
+                        <li><a href="shipping.html">Shipping Info</a></li>
+                        <li><a href="returns.html">Returns</a></li>
+                        <li><a href="customer-service/size-guide.html">Size Guide</a></li>
+                        <li><a href="customer-service/faq.html">FAQ</a></li>
+                    </ul>
+                </li>
+                <li><a href="index.html#contact" class="nav-link">Contact</a></li>
+            </ul>
+            <div class="nav-actions">
+                <div class="nav-account" id="navAccount">
+                    <a href="login.html" class="account-btn"><span>👤</span><span id="accountLabel">Login / Sign Up</span></a>
+                </div>
+                <button class="wishlist-btn" id="wishlistBtn"><span>♡</span><span class="wishlist-count" id="wishlistCount">0</span></button>
+                <a href="index.html" class="cart-btn" id="cartBtnLink" style="text-decoration:none;color:inherit;"><span>🛒</span><span class="cart-count" id="cartCount">0</span></a>
+            </div>
+        </div>
+    </nav>
+    <div class="toast-container" id="toastContainer"></div>
+    <main class="cart-summary-page">
+        <div class="container">
+            <h1 class="section-title">Cart Summary</h1>
+            <div id="cartSummaryContent"><p class="empty-cart">Your cart is empty</p></div>
+            <div id="cartSummaryFooter" class="cart-summary-footer" style="display:none;">
+                <div class="cart-summary-total"><strong>Total: R<span id="cartSummaryTotal">0.00</span></strong></div>
+                <div class="cart-summary-actions">
+                    <a href="index.html#shop" class="btn-secondary">Continue shopping</a>
+                    <button type="button" class="btn-primary" id="checkoutBtnSummary">Proceed to checkout</button>
+                </div>
+            </div>
+        </div>
+    </main>
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section"><h3>Urban Threads</h3><p>Your destination for premium streetwear.</p></div>
+                <div class="footer-section"><h4>Quick Links</h4><ul><li><a href="index.html">Home</a></li><li><a href="index.html#shop">Shop</a></li><li><a href="about us/about.html">About Us</a></li></ul></div>
+            </div>
+            <div class="footer-bottom"><p>&copy; 2024 Urban Threads. All rights reserved.</p></div>
+        </div>
+    </footer>
+    <script src="https://www.gstatic.com/firebasejs/8.10.0/firebase-app.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/8.10.0/firebase-auth.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/8.10.0/firebase-firestore.js"></script>
+    <script src="firebase-init.js"></script>
+    <script src="firebase-auth.js"></script>
+    <script src="firebase-firestore.js"></script>
+    <script type="module" src="script.js"></script>
+    <script src="cart-page.js"></script>
+</body>
+</html>
